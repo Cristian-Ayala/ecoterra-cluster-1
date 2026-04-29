@@ -7,7 +7,7 @@ import vue from "@vitejs/plugin-vue";
 export default defineConfig({
   logLevel: "silent",
   plugins: [vue()],
-  base: "https://cristian-ayala.github.io/ecoterra-cluster-1/",
+  base: "/ecoterra-cluster-1/",
   resolve: {
     alias: {
       "@": fileURLToPath(new URL("./src", import.meta.url)),
