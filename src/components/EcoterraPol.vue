@@ -304,6 +304,7 @@ let isDragging = false;
 let dragStart = { x: 0, y: 0 };
 let initialViewBox = { x: 0, y: 0, w: 0, h: 0 };
 const justDragged = ref(false);
+let touchZoom = { active: false, initialDistance: 0, initialViewBox: null };
 
 // Función para zoom con rueda del mouse
 function handleWheel(e) {
@@ -514,17 +515,55 @@ onMounted(() => {
 
   // Event listeners para touch
   containerRef.value.addEventListener("touchstart", (e) => {
-    if (!isZoomed.value) return;
-    const touch = e.touches[0];
-    startDrag({ clientX: touch.clientX, clientY: touch.clientY });
-    e.preventDefault();
+    if (e.touches.length === 2) {
+      touchZoom.active = true;
+      const touch1 = e.touches[0];
+      const touch2 = e.touches[1];
+      touchZoom.initialDistance = Math.hypot(touch1.clientX - touch2.clientX, touch1.clientY - touch2.clientY);
+      const [x, y, w, h] = viewBox.value.split(" ").map(Number);
+      touchZoom.initialViewBox = { x, y, w, h };
+      e.preventDefault();
+    } else if (e.touches.length === 1 && isZoomed.value) {
+      const touch = e.touches[0];
+      startDrag({ clientX: touch.clientX, clientY: touch.clientY });
+      e.preventDefault();
+    }
   });
   containerRef.value.addEventListener("touchmove", (e) => {
-    const touch = e.touches[0];
-    drag({ clientX: touch.clientX, clientY: touch.clientY });
-    e.preventDefault();
+    if (touchZoom.active && e.touches.length === 2) {
+      const touch1 = e.touches[0];
+      const touch2 = e.touches[1];
+      const currentDistance = Math.hypot(touch1.clientX - touch2.clientX, touch1.clientY - touch2.clientY);
+      const zoomFactor = currentDistance / touchZoom.initialDistance;
+      const newW = touchZoom.initialViewBox.w / zoomFactor;
+      const newH = touchZoom.initialViewBox.h / zoomFactor;
+      let finalW = Math.max(100, newW);
+      let finalH = Math.max(100, newH);
+      let finalX = touchZoom.initialViewBox.x + (touchZoom.initialViewBox.w - finalW) / 2;
+      let finalY = touchZoom.initialViewBox.y + (touchZoom.initialViewBox.h - finalH) / 2;
+      if (finalW > ORIGINAL_VB.w) {
+        finalW = ORIGINAL_VB.w;
+        finalH = ORIGINAL_VB.h;
+        finalX = ORIGINAL_VB.x;
+        finalY = ORIGINAL_VB.y;
+      }
+      viewBox.value = `${finalX} ${finalY} ${finalW} ${finalH}`;
+      isZoomed.value = viewBox.value !== `${ORIGINAL_VB.x} ${ORIGINAL_VB.y} ${ORIGINAL_VB.w} ${ORIGINAL_VB.h}`;
+      updatePopupPosition();
+      e.preventDefault();
+    } else if (!touchZoom.active && isDragging) {
+      const touch = e.touches[0];
+      drag({ clientX: touch.clientX, clientY: touch.clientY });
+      e.preventDefault();
+    }
   });
-  containerRef.value.addEventListener("touchend", stopDrag);
+  containerRef.value.addEventListener("touchend", (e) => {
+    if (touchZoom.active) {
+      touchZoom.active = false;
+    } else if (isDragging) {
+      stopDrag();
+    }
+  });
 });
 
 function updatePopupPosition() {
