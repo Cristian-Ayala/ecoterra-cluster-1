@@ -10,7 +10,7 @@
       <path
         id="green-areas"
         fill-rule="evenodd"
-        class="b no-show no-label"
+        class="green-areas no-show no-label"
         d="m1158.2 499c-7.7 0-14-6.3-14-14 0-7.7 6.3-14 14-14 7.8 0 14 6.3 14 14 0 7.7-6.2 14-14 14zm19.8 333.5c-16 0-29-13-29-29 0-16 13-29 29-29 16 0 29 13 29 29 0 16-13 29-29 29zm-30.3-133.1l-2 59.9c0 0-4.4 14.8 21.3-0.3 2.9-1.7 28.1 3.7 18.9-10.3-1.2-6.5-20.3-56.8-21.3-60.4-0.1-7.9-6.6-6-6.6-6-6.7 1.1-10.4-4.8-10.3 17.1zm28.3 159.6c0.5-12.1 9.4-11 9 0-0.3 8.9-1 38.4-1 43 0.1 8.7-9.7 9.6-9 0m-6 28c-3.4 9.3-20.6 48.3-22.5 54.3-2.6 8.3 4.3 8.4 7.5 9.7 3.2 1.3 10.6 4.5 18 7 5.5 1.8 8.8 2.3 9-5 0.2-7.3 1.7-50.2 2-63 0.5-18.8-6.2-24.4-14-3zm-38-101c0 2.8 0 10 0 10l21 1c0 0-10-12.4-13-15-6.5-5.6-8 1.2-8 4zm79 6h20c0 0 0.4-6.9 0-10-0.4-3.7-4.4-11.5-12.4-0.9-3.6 5.1-7.6 10.9-7.6 10.9zm-561-369c0 0 50 1.2 58 6 20.5 4.3 56.5 14.5 61 15 4.5 0.5 14.6-2.6 12 19-2.6 21.6-4.3 115.7-5 132-0.7 16.3-4.1 14.4-20 14-15.9-0.4-101-4-101-4 0 0-15 5.4-10-22-0.1-29.3 5-160 5-160zm-490 64c3.8-7 11-24.4 13-27 2-2.6 1.5-12.1 16-11 14.5 1.1 35 2.7 39 3 4 0.3 8.1-3.5 9 10 0.9 13.5-2.6 111.2-3 121-0.4 9.8-1.7 9.2-12 9-10.3-0.2-29 0-29 0 0 0-31.8-60.5-35-66-9.6-16.6-1.8-32 2-39zm1198 417c-0.8 7.6-2.1 69.3-2 74 0.1 4.7-4.2 12.3 18 13 23.5-3.7 85.3-14.2 92-15 6.7-0.8 17.8-0.4 13-15-4.8-14.6-20.4-59.2-18-53 2.4 6.2-3.3-17.4-16-12-21.7-0.8-75-2-75-2 0 0-14.7-3.9-12 10zm25 103l-13 27 48 20-8-51zm82-143l15 49 19-6-15-51zm-91-356l-1 32 12 48 28-8-13-75zm-25-195l9 49 20-2-9-51zm-544-114l23 9c0 0 2-4.8 3-10 1-5.2 7.8-14.5 18-14 10.2 0.5 130 4 130 4l-146-66zm175 25v-34l92 34zm39 488v28l43 1 1-33h-7v-2h-17l1 6zm-105 37c7.1-0.1 71.5 1.7 76 2 4.5 0.3 6.2-0.6 6 9-0.2 9.6-0.1 10.4-12 13-11.9 2.6-13.8 3.3-32 1-18.2-2.3-38.6-8.5-42-9-9.8-1.5-7.4-19.6 4-16zm-103 79c3 1.8 13.2 7.1 15.5 7.4 2.3 0.4 13.8 0.7 17.5-0.4 3.7-1.1 16.1-3.3 17-5 0.9-1.7 8.3-4.4-5-6-13.3-1.6-43-2-43-2 0 0-10.6-0.8-5 4m-16 5v18l71 6 12 2c0 0 4.7-19.5 3-20-0.2-0.1 6.2 1.1-2 0.2-8.2-1-30.9 6.5-45.5 8.2-15.4-1.4-38.3-18.4-38.5-14.4zm-613.9-426.6c-4 15.6-4.3 15.3-6.5 21.6-2.8 9.5-9.3 9.6-8.8-0.1-0.2-1.8 2.4-8.2 6.4-23.8 4.1-15.5 2.8-13.4 5.5-21.4 1.5-7.2 8.9-9.7 9.1 0.1-0.2 3.1-1.7 8.1-5.7 23.6zm-31.1 65.6c-2.8 5.1 6.3-12.3 7-15 0.6-6 12.1-12.1 8 3-4.1 15.1-11 21-11 21 0 0-7.8 11.9-8 18-0.2 6.1-9.8 6.4-8-4 1.8-10.4 14.8-28.1 12-23zm-12 54c-3.6-13.1 5-17.8 9-2 3.6 14.4 13.8 28.1 14.7 29.5 0.8 1.4 13.3 24.6 14.6 28.8 6.6 8.8-0.9 16.6-7.3 4.7-3.6-6.8-17.1-31.3-19.8-35.1-2.7-3.8-10.5-23.5-11.2-25.9zm52 119.9c0 9.4 12.1 11.9 9.4-0.3-2.5-11.5-3.5-17.6-5.4-23.6-1-9.6-11.6-12.2-8 3 1.1 5.3 4 13.8 4 20.9zm3 34.1c-0.8-10.9 8.7-12.6 9 0 0.2 6.9-0.9 20.5-1 25 1.3 7.7-9.3 13.5-9 0m34 26c-12.7 0-14.3 8.8 0 9 7.5 0.1 35.6-0.2 38.8 0 13.7 2.9 20.1-9.2-2.8-8-12.5-0.5-32.1-1-36-1zm70 2c-12.7 0-14.3 8.8 0 9 7.5 0.1 35.6-0.2 38.8 0 13.7 2.9 20.1-9.2-2.8-8-12.5-0.5-32.1-1-36-1zm72.6 1.9c-8.3 0.1-9.3 9 0 9 4.9 0 23.3-0.6 25.4-0.4 8.9 2.7 13.1-9.5-1.9-8-8.1-0.3-21-0.7-23.5-0.6zm56 2c-8.3 0.1-9.3 9 0 9 4.9 0 23.3-0.6 25.4-0.4 8.9 2.7 13.1-9.5-1.9-8-8.1-0.3-21-0.7-23.5-0.6zm57 1c-8.3 0.1-9.3 9 0 9 4.9 0 23.3-0.6 25.4-0.4 8.9 2.7 13.1-9.5-1.9-8-8.1-0.3-21-0.7-23.5-0.6zm320 9c-8.3 0.1-9.3 9 0 9 4.9 0 23.3-0.6 25.4-0.4 8.9 2.7 13.1-9.5-1.9-8-8.1-0.3-21-0.7-23.5-0.6zm605.5-37.8c-2.6-7.8-11.3-6.2-8.6 2.7 1.4 4.7 7.4 22 7.9 24.1 0 9.3 12.9 9.7 7.1-4.1-2.1-7.9-5.6-20.3-6.4-22.7zm-14.2-55.9c-2.1-8-10.9-6.9-8.7 2.1 1.1 4.8 6.1 22.5 6.4 24.6-0.4 9.3 12.3 10.4 7.4-3.7-1.7-8-4.4-20.5-5.1-23zm-15-61c-2.1-8-10.9-6.9-8.7 2.1 1.1 4.8 6.1 22.5 6.4 24.6-0.4 9.3 12.3 10.4 7.4-3.7-1.7-8-4.4-20.5-5.1-23zm-11.2-113.7c0.1-8.3-8.7-9.6-9-0.3-0.2 4.9-0.1 23.3-0.4 25.4-3 8.8 9 13.4 8-1.6 0.6-8.1 1.4-20.9 1.4-23.5zm-508.1 270.4c-8.3 0.1-9.3 9 0 9 4.9 0 23.3-0.6 25.4-0.4 8.9 2.7 13.1-9.5-1.9-8-8.1-0.3-21-0.7-23.5-0.6zm8-317c-8.3 0.1-9.3 9 0 9 4.9 0 23.3-0.6 25.4-0.4 8.9 2.7 13.1-9.5-1.9-8-8.1-0.3-21-0.7-23.5-0.6zm-54-2c-8.3 0.1-9.3 9 0 9 4.9 0 23.3-0.6 25.4-0.4 8.9 2.7 13.1-9.5-1.9-8-8.1-0.3-21-0.7-23.5-0.6zm-207.6-31.9c-8.3-0.5-10 8.3-0.7 8.9 4.9 0.4 23.3 1.1 25.3 1.4 8.7 3.3 13.8-8.5-1.2-8.1-8.2-0.9-20.9-2.1-23.4-2.2zm-57-6c-8.3-0.5-10 8.3-0.7 8.9 4.9 0.4 23.3 1.1 25.3 1.4 8.7 3.3 13.8-8.5-1.2-8.1-8.2-0.9-20.9-2.1-23.4-2.2zm-56-5c-8.3-0.5-10 8.3-0.7 8.9 4.9 0.4 23.3 1.1 25.3 1.4 8.7 3.3 13.8-8.5-1.2-8.1-8.2-0.9-20.9-2.1-23.4-2.2zm-56-6c-8.3-0.5-10 8.3-0.7 8.9 4.9 0.4 23.3 1.1 25.3 1.4 8.7 3.3 13.8-8.5-1.2-8.1-8.2-0.9-20.9-2.1-23.4-2.2zm-57-6c-8.3-0.5-10 8.3-0.7 8.9 4.9 0.4 23.3 1.1 25.3 1.4 8.7 3.3 13.8-8.5-1.2-8.1-8.2-0.9-20.9-2.1-23.4-2.2zm-56-5c-8.3-0.5-10 8.3-0.7 8.9 4.9 0.4 23.3 1.1 25.3 1.4 8.7 3.3 13.8-8.5-1.2-8.1-8.2-0.9-20.9-2.1-23.4-2.2zm-57-6c-8.3-0.5-10 8.3-0.7 8.9 4.9 0.4 23.3 1.1 25.3 1.4 8.7 3.3 13.8-8.5-1.2-8.1-8.2-0.9-20.9-2.1-23.4-2.2zm-56-6c-8.3-0.5-10 8.3-0.7 8.9 4.9 0.4 23.3 1.1 25.3 1.4 8.7 3.3 13.8-8.5-1.2-8.1-8.2-0.9-20.9-2.1-23.4-2.2zm807.6 77.9c-8.3 0.1-9.3 9 0 9 4.9 0 23.3-0.6 25.4-0.4 8.9 2.7 13.1-9.5-1.9-8-8.1-0.3-21-0.7-23.5-0.6zm210.5 5c-8-1.4-14.9 7.1-4.3 9.7 15.2 0.2 101.3 2.6 107.8 2.9 12.7 0.8 13.1-8.5 2-10.5-25.4-0.6-97.7-2.1-105.5-2.1zm-154.5-3c-8.3 0.1-9.3 9 0 9 4.9 0 23.3-0.6 25.4-0.4 8.9 2.7 13.1-9.5-1.9-8-8.1-0.3-21-0.7-23.5-0.6zm-536.2 302c-9.3 0.2-10.4 9 0 9 5.5-0.1 26.1-0.8 28.4-0.6 10 2.6 14.7-9.5-2-8-9.2-0.3-23.5-0.5-26.4-0.4zm53 1c-9.3 0.2-10.4 9 0 9 5.5-0.1 26.1-0.8 28.4-0.6 10 2.6 14.7-9.5-2-8-9.2-0.3-23.5-0.5-26.4-0.4zm63.9 1.9c-12.7 0-14.5 9.2-0.2 9.3 7.5 0.1 35.7-0.4 38.9-0.1 13.6 2.9 20.3-9.7-2.7-8.3-12.5-0.5-32.1-0.9-36-0.9zm71 2c-12.7 0-14.5 9.2-0.2 9.3 7.5 0.1 35.7-0.4 38.9-0.1 13.6 2.9 20.3-9.7-2.7-8.3-12.5-0.5-32.1-0.9-36-0.9zm203.8-312.3c-16 0-17.4 10.4 0.6 10.6 9.5 0.2 44.9-0.2 49 0.1 17.4 3.3 24.6-10.9-4.2-9.5-15.7-0.5-40.5-1.2-45.4-1.2zm356.1 326.6c-26.2-0.2-28.3 10.7 1.2 11.2 15.4 0.2 73.4 0.3 80.1 0.7 28.5 3.7 40.2-11.2-6.9-10.1-25.8-0.8-66.4-1.8-74.4-1.8zm-866.2-59.1l40 0.1v19.9c0 0 0.9 5.9-6 6-6.9 0.1-27 0-27 0 0 0-7.3-0.6-7-6 0.3-5.4 0-20 0-20zm603 53c0 0 25.8 0.4 29.1 0.5 5.3 0.2 9.1 9.1-3.1 9.5-12.2 0.4-13.8-1.3-19 1-5.2 2.3-12.9 1.1-13-2-0.1-3.1-0.4-9.6 6-9zm64 2c2.2-0.2 4.7-0.3 7 0 2.3 0.3 8.1 5.8 2 8-6.1 2.2-10.1 1.1-11 1-3-0.3-7.7-7.8 0-9m49 10c-2.8 0-5-2.2-5-5 0-2.8 2.2-5 5-5 2.8 0 5 2.2 5 5 0 2.8-2.2 5-5 5zm99 3c-2.8 0-5-2.2-5-5 0-2.8 2.2-5 5-5 2.8 0 5 2.2 5 5 0 2.8-2.2 5-5 5zm-571.8-364.8c-8.4-1-8.2 8.1-3.4 8.2 8.1 0.3 43.2 4.6 43.2 4.6 0 0 73.9 17.5 78 19 4.9 1.7 9-7.7 3-9-14.9-3.3-72-17-72-17 0 0-46.4-5.5-48.8-5.8zm537.4 47c-2.6 0-4.6-2.1-4.6-4.6 0-2.6 2-4.6 4.6-4.6 2.5 0 4.6 2 4.6 4.6 0 2.5-2.1 4.6-4.6 4.6zm-70-2c-2.6 0-4.6-2.1-4.6-4.6 0-2.6 2-4.6 4.6-4.6 2.5 0 4.6 2 4.6 4.6 0 2.5-2.1 4.6-4.6 4.6zm-4.6 25.8h20l-5 145c0 0 3.5 2.5 4-3 0.5-5.5 5-144 5-144 0 0-8.4-9.4-10.5-10.9-2.1-3.4-14.2-4.3-13.5 1.9m58 12l21 1c0 0-0.7-8-1-11-0.7-7.3-9.5-5.9-14-2-4.5 3.9-11.1 8-11 14 0.1 6-3.1 135.4-3 139 0.1 4.7 3 5 3 5zm-24.2 4.2c0.6-5.8 8.4-6.1 8.2-0.2-0.1 3.4-1 56.7-1.1 59.9-0.1 3.8-8.2 4.1-8.5 0-0.1-3.5 1.1-56.1 1.4-59.7zm-2 79c0.6-5.8 8.4-6.1 8.2-0.2-0.1 3.4-1 56.7-1.1 59.9-0.1 3.8-8.2 4.1-8.5 0-0.1-3.5 1.1-56.1 1.4-59.7zm-1069.8 273.8v16c0 0 706 20.7 711.7 19.8 5.7-0.9 172.6 14.3 184.3 16.2 11.7 1.9 123 41.6 129.5 45.2 6.4 3.5-55.7-24.8-70.5-30.2-14.8-5.4-96-27-96-27 0 0-37.3-9.3-59.4-12.3-22.1-3-65.1-6.4-101.7-7.4-36.6-1-697.9-20.3-697.9-20.3zm1171.8 157.9l33.2 15.1 144 75 69 28 11-14-167-69zm-100-189.9c0 0-1.2 57.9-1.8 63-0.6 5.1-9.3 34.3-13 41-3.7 6.7-18.4 19.8-24 22-5.5 2.2-11.2 6.1 2 5 13.3-1.2 27.6-18.3 30-27 2.4-8.7 12.9-33 13-42 0.2-9 1.9-51.3 0.6-55.9-1.1-3.9-6.8-6.1-6.8-6.1zm48.9 2.8c0.3-3.1 8.1-8.8 8.1-8.8l-3.9 146.5c0 0 1.1 22.3 15.4 34 6.2 5.1-12.2-3.2-14.3-6.5-2-3.4-9.6-13.8-10-35-0.1-6.5 4.5-127.1 4.7-130.2zm327.3 236.2l-3 34-16.3 21.3-89.8-37.6m-298.9-636.7c0 0-2.2 7.5 3 8 5.3 0.5 8 0 8 0l8-8zm19-0.2c0 0 5.1-132 5-136.8-1.9-3.6-4-3.8-4-8 0.1-4.2 0-27 0-27 0 0 6.9-0.5 7 10 0.1 10.5-3 156-3 156zm46.9-171.8c0 0-7.8 2.4-8.2 12.3-0.3 9.8-4.4 155.6-4.4 155.6l4.7 6.1 3-140h4zm-7.8 174.2l19.9-0.2c0 0 0.1 7.9-6 8-9.3 0.3-13.7-5.7-13.9-7.8zm-25.1-12.2c0.8 4.8 10 2.9 10 0-0.1-2.9 3.4-112.3 2.9-115.1-0.6-4-9.5-3.3-9.2 0.2 0.1 2.5-3.7 111.9-3.7 111.9m4-128c0.2 2.6 9 4.1 9.2-0.1 0.2-4.6 0.9-27.6 0.8-29.9-0.2-4.2-8.3-4.5-9 1-0.4 3-1.3 26.4-1 29zm195 256c-0.7-8.7 8.7-5 8-1-0.6 3.2 0 11 0 11 0 0 4.7 11.4 5 17 0.3 5.6-7.4 7.9-9 3-1.7-4.8-4-21-4-21 0 0 0.3-5.4 0-9zm-52-280c0 0-25.4 17.8-22.7 16.2 2.7-1.7-2.8-1-2.8 9.7 0 10.6-0.5 66.1-0.5 66.1l41 2z"
       />
       <path
@@ -140,45 +140,6 @@
       <path id="pol-70" class="pol-70" d="m1301 296l17 95-44-2-1 21h69l-26-127z" />
     </svg>
 
-    <!-- Controles del mapa -->
-    <div class="map-controls">
-      <button
-        v-if="popup.show"
-        @click="goToSelectedPolygon"
-        class="control-btn up-btn"
-        title="Ir al polígono seleccionado"
-      >
-        <svg
-          width="20"
-          height="20"
-          viewBox="0 0 24 24"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
-          <circle cx="12" cy="12" r="2" fill="currentColor" />
-          <path d="M12 2v4M12 18v4M2 12h4M18 12h4" stroke="currentColor" stroke-width="2" />
-        </svg>
-      </button>
-      <button v-if="isZoomed" @click="resetZoom" class="control-btn locate" title="Centrar mapa">
-        <svg
-          width="20"
-          height="20"
-          viewBox="0 0 24 24"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <circle cx="10" cy="10" r="6" stroke="currentColor" stroke-width="2" fill="none" />
-          <path d="M14 14L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-          <!-- Casa en el centro -->
-          <path d="M8 9 L10 7 L12 9 L12 11 L8 11 Z" fill="currentColor" />
-          <path d="M9.5 10 L10.5 10 M10 9 L10 10" stroke="white" stroke-width="0.5" />
-        </svg>
-      </button>
-      <button @click="zoomIn" class="control-btn zoom-in-btn" title="Acercar">+</button>
-      <button @click="zoomOut" class="control-btn zoom-out-btn" title="Alejar">−</button>
-    </div>
-
     <!-- Popup Informativo -->
     <transition name="popup">
       <div
@@ -194,50 +155,104 @@
       </div>
     </transition>
 
-    <!-- Popup de Búsqueda -->
-    <transition name="popup">
-      <div v-if="!isZoomed" class="search-popup">
-        <div class="popup-header">
-          <strong>Buscar</strong>
-        </div>
-        <div class="popup-body">
-          <div class="radio-group">
-            <label>
-              <input type="radio" v-model="searchType" value="poligono" />
-              Polígono
-            </label>
-            <label>
-              <input type="radio" v-model="searchType" value="espacios" />
-              Espacios Comunes
-            </label>
+    <!-- Contenedor sticky div bottom -->
+    <div class="map-bottom-bar">
+      <!-- Popup de Búsqueda -->
+      <transition name="popup">
+        <div v-if="!isZoomed" class="search-popup">
+          <div class="popup-header">
+            <strong>Buscar</strong>
           </div>
-          <form class="search-container" @submit.prevent="performSearch">
-            <div v-if="searchType === 'poligono'" class="search-input">
-              <input
-                type="text"
-                v-model="poligonoNumber"
-                @input="handlePoligonoInput"
-                placeholder="Número de polígono"
-              />
+          <div class="popup-body">
+            <div class="radio-group">
+              <label>
+                <input type="radio" v-model="searchType" value="poligono" />
+                Polígono
+              </label>
+              <label>
+                <input type="radio" v-model="searchType" value="espacios" />
+                Espacios Comunes
+              </label>
             </div>
-            <div v-if="searchType === 'espacios'" class="search-input">
-              <select v-model="selectedEspacio">
-                <option value="bkb">Cancha de Básquetbol</option>
-                <option value="swimmingpool">Piscina</option>
-                <option value="club-house">Casa Club</option>
-                <option value="soccer">Cancha de Fútbol</option>
-              </select>
-            </div>
-            <button type="submit" class="search-btn" title="Buscar">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2"/>
-                <path d="m21 21-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </button>
-          </form>
+            <form class="search-container" @submit.prevent="performSearch">
+              <div v-if="searchType === 'poligono'" class="search-input">
+                <input
+                  type="text"
+                  v-model="poligonoNumber"
+                  @input="handlePoligonoInput"
+                  placeholder="Número de polígono"
+                />
+              </div>
+              <div v-if="searchType === 'espacios'" class="search-input">
+                <select v-model="selectedEspacio">
+                  <option value="bkb">Cancha de Básquetbol</option>
+                  <option value="swimmingpool">Piscina</option>
+                  <option value="club-house">Casa Club</option>
+                  <option value="soccer">Cancha de Fútbol</option>
+                </select>
+              </div>
+              <button type="submit" class="search-btn" title="Buscar">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2" />
+                  <path
+                    d="m21 21-4.35-4.35"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </form>
+          </div>
         </div>
+      </transition>
+
+      <!-- Controles del mapa -->
+      <div class="map-controls">
+        <button
+          v-if="popup.show"
+          @click="goToSelectedPolygon"
+          class="control-btn up-btn"
+          title="Ir al polígono seleccionado"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+            <circle cx="12" cy="12" r="2" fill="currentColor" />
+            <path d="M12 2v4M12 18v4M2 12h4M18 12h4" stroke="currentColor" stroke-width="2" />
+          </svg>
+        </button>
+        <button v-if="isZoomed" @click="resetZoom" class="control-btn locate" title="Centrar mapa">
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle cx="10" cy="10" r="6" stroke="currentColor" stroke-width="2" fill="none" />
+            <path d="M14 14L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <!-- Casa en el centro -->
+            <path d="M8 9 L10 7 L12 9 L12 11 L8 11 Z" fill="currentColor" />
+            <path d="M9.5 10 L10.5 10 M10 9 L10 10" stroke="white" stroke-width="0.5" />
+          </svg>
+        </button>
+        <button @click="zoomIn" class="control-btn zoom-in-btn" title="Acercar">+</button>
+        <button @click="zoomOut" class="control-btn zoom-out-btn" title="Alejar">−</button>
       </div>
-    </transition>
+    </div>
   </div>
 </template>
 <!-- eslint-enable max-len -->
@@ -598,10 +613,10 @@ function getLabel(id) {
 
 <style scoped>
 .map-container {
-  position: fixed;
+  position: relative;
   inset: 0;
   width: 100vw;
-  height: 100vh;
+  height: 100dvh;
   margin: 0;
   padding: 0;
   background-color: #f8f9fa;
@@ -715,6 +730,7 @@ function getLabel(id) {
   color: #475569;
   line-height: 1.6;
   background: #ffffff;
+  border-radius: 1rem;
 }
 
 .popup-body p {
@@ -828,8 +844,8 @@ function getLabel(id) {
   fill: #fff;
 }
 
-.b {
-  fill: #19ca19;
+.green-areas {
+  fill: #5a9c5a;
 }
 
 .c {
@@ -1273,15 +1289,46 @@ function getLabel(id) {
   filter: brightness(1.15);
 }
 
+/* Barra inferior del mapa */
+.map-bottom-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: end;
+  padding: clamp(12px, 3vh, 24px);
+  padding-bottom: calc(clamp(12px, 3vh, 1000px) + env(safe-area-inset-bottom, 0px));
+  pointer-events: none;
+  z-index: 200;
+}
+
+/* Popup de Búsqueda */
+.search-popup {
+  grid-column: 2;
+  width: clamp(260px, 72vw, 300px);
+  pointer-events: auto;
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.15),
+    0 8px 16px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  transition:
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+  border: 1px solid rgba(226, 232, 240, 0.5);
+  backdrop-filter: blur(10px);
+}
+
 /* Controles del mapa */
 .map-controls {
-  position: absolute;
-  bottom: 20px;
-  right: 20px;
+  grid-column: 3;
+  justify-self: right;
+  margin-left: clamp(8px, 2vw, 16px);
   display: flex;
   flex-direction: column;
   gap: 8px;
-  z-index: 100;
+  pointer-events: auto;
 }
 
 .control-btn {
@@ -1318,38 +1365,5 @@ function getLabel(id) {
 
 .locate:hover {
   background: linear-gradient(135deg, #4b5563 0%, #1f2937 100%);
-}
-
-/* Popup de Búsqueda */
-.search-popup {
-  position: absolute;
-  bottom: 20px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
-  padding: 0;
-  border-radius: 16px;
-  box-shadow:
-    0 20px 40px rgba(0, 0, 0, 0.15),
-    0 8px 16px rgba(0, 0, 0, 0.1);
-  min-width: 300px;
-  z-index: 50;
-  font-family:
-    system-ui,
-    -apple-system,
-    sans-serif;
-  overflow: hidden;
-  transition:
-    box-shadow 0.3s ease,
-    transform 0.3s ease;
-  border: 1px solid rgba(226, 232, 240, 0.5);
-  backdrop-filter: blur(10px);
-}
-
-.search-popup:hover {
-  box-shadow:
-    0 25px 50px rgba(0, 0, 0, 0.2),
-    0 12px 20px rgba(0, 0, 0, 0.12);
-  transform: translateX(-50%) translateY(-4px);
 }
 </style>
